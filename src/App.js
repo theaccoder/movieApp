@@ -15,7 +15,7 @@ import MovieDetail from './pages/moviesDetail/MovieDetail'
 import TvShowsDetail from './pages/tvShowsDetail/TvShowsDetail'
 import Add from './pages/dashboard/add/Add'
 import { useGetTrendingMovieQuery } from './service/moviecontroller'
-
+// Clears the user session from localStorage and redirects to the login page
 function Logout (){
   const {REACT_APP_SESSION_ID} = process.env
   const navigator = useNavigate();
